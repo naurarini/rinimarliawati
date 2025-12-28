@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Naura Gorden Balangan - Gorden Berkualitas untuk Rumah Anda</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .hero {
+            background-image: url('https://via.placeholder.com/1200x400?text=Gorden+Balangan'); /* Ganti dengan gambar hero toko */
+            background-size: cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .section {
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .product {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin: 10px;
+            padding: 20px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        button {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #c0392b;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Toko Naura Gorden Balangan</h1>
+        <p>Gorden berkualitas tinggi untuk rumah dan kantor Anda</p>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h1>Selamat Datang di Toko Naura</h1>
+            <p>Temukan koleksi gorden terbaik di Balangan dengan harga terjangkau dan layanan prima.</p>
+            <button onclick="scrollToSection('products')">Lihat Produk</button>
+        </div>
+    </section>
+
+    <section id="products" class="section">
+        <h2>Produk Unggulan Kami</h2>
+        <div class="products">
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Gorden+Motif" alt="Gorden Motif">
+                <h3>Gorden Motif</h3>
+                <p>Gorden dengan berbagai motif menarik, cocok untuk ruang tamu.</p>
+                <p>Harga: Rp 150.000</p>
+                <button>Hubungi Kami</button>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Gorden+Minimalis" alt="Gorden Minimalis">
+                <h3>Gorden Minimalis</h3>
+                <p>Desain sederhana dan elegan untuk kamar tidur.</p>
+                <p>Harga: Rp 120.000</p>
+                <button>Hubungi Kami</button>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/300x200?text=Gorden+Anti+Sinari" alt="Gorden Anti Sinari">
+                <h3>Gorden Anti Sinari</h3>
+                <p>Perlindungan maksimal dari sinar matahari.</p>
+                <p>Harga: Rp 200.000</p>
+                <button>Hubungi Kami</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Tentang Kami</h2>
+        <p>Toko Naura Gorden Balangan telah melayani pelanggan sejak 2010 dengan komitmen untuk menyediakan gorden berkualitas tinggi. Kami menawarkan konsultasi gratis dan pemasangan di tempat.</p>
+    </section>
+
+    <section class="section">
+        <h2>Kontak Kami</h2>
+        <p>Alamat: Jl. Raya Balangan No. 123, Balangan</p>
+        <p>Telepon: 0812-3456-7890</p>
+        <p>Email: info@tokonaura.com</p>
+        <button onclick="alert('Terima kasih! Kami akan segera menghubungi Anda.')">Pesan Sekarang</button>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Toko Naura Gorden Balangan. Semua hak dilindungi.</p>
+    </footer>
+
+    <script>
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
